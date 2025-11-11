@@ -1,0 +1,9 @@
+/* static/style.css - minimal styling */
+body { font-family: Arial, sans-serif; background:#f2f2f2; padding:20px; }
+.container { max-width:800px; margin:0 auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+.inline-form input { margin-right:8px; padding:6px; }
+.tasks { list-style:none; padding:0; margin-top:16px; }
+.task { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #eee; }
+.task.done strong { text-decoration:line-through; color: #888; }
+.desc { margin:4px 0; color:#555; }
+.right a { color:#007bff; text-decoration:none; }
